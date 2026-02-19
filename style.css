@@ -8,3 +8,7 @@
 .login input{
     margin-bottom: 15px;
 }
+.active{
+    background-color: #422ad5;
+    color: white;
+}
